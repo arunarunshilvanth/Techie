@@ -164,7 +164,7 @@ export default function NarveeLoader({ onComplete }) {
 
         {/* Brand */}
         <div className="nl-brand">
-          <h1 className="nl-brand-name">Narvee Tech</h1>
+          <h1 className="nl-brand-name">Techie</h1>
           <p className="nl-tagline">WE WORK FOR YOUR PROFIT</p>
         </div>
 
